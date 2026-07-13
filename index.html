@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Management System</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+    
+</head>
+<body>
+
+<nav>
+    <h2>📚 Library Management</h2>
+    <input type="text" id="searchInput" placeholder="🔍 Search Books..." class="search-box" onkeyup="searchBooks()">
+    
+
+    <ul>
+        <li><a href="index.html">Dashboard</a></li>
+        <li><a href="addbook.html">Add Book</a></li>
+        <li><a href="borrow.html">Borrow</a></li>
+        <li><a href="return.html">Return</a></li>
+        <li><a href="profile.html">Profile</a></li>
+        <li><a href="login.html">Login</a></li>
+    </ul>
+</nav>
+        
+
+    <div class="container">
+
+        <h1>Dashboard</h1>
+       
+</footer>
+
+        <div class="cards">
+            <div class="card">
+                <h3>Total Books</h3>
+                <p id="totalBooks">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Available Books</h3>
+                 <p id="availableBooks">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Borrowed Books</h3>
+                 <p id="borrowedBooks">0</p>
+            </div>
+        </div>
+
+        <h2>Book List</h2>
+
+        <table>
+            <tr>
+                <th>ID</th>
+                <th>Book Name</th>
+                <th>Author</th>
+                <th>Category</th>
+            </tr>
+
+            <tr>
+                <td>1</td>
+                <td>Java Programming</td>
+                <td>James Gosling</td>
+                <td>Programming</td>
+                <td>
+       
+<button onclick="deleteBook(this)">Delete</button>
+<button onclick="editBook(this)">Edit</button>
+            </td>
+
+            </tr>
+            
+            <tr>
+                <td>2</td>
+                <td>Python Programming</td>
+                <td>Guido van Rossum</td>
+                
+            </tr>
+
+            <tr>
+                <td>3</td>
+                <td>C++ Programming</td>
+                <td>Bjarne Stroustrup</td>
+                <td>Programming</td>
+               
+            </tr>
+
+            <tr>
+                <td>4</td>
+                <td>JavaScript Programming</td>
+                <td>Brendan Eich</td>
+                <td>Programming</td>
+                
+            </tr>
+
+            <tr>
+                <td>5</td>
+                <td>Effective Java</td>
+                <td>Joshua Bloch</td>
+                <td>Programming</td>
+                
+            </tr>
+
+            <tr>
+                <td>6</td>
+                <td>Clean Code</td>
+                <td>Robert C. Martin</td>
+                <td>Programming</td>
+               
+            </tr>
+
+            <tr>
+                <td>7</td>
+                <td>The Alchemist</td>
+                <td>Paulo Coelho</td>
+                <td>Fiction</td>
+               
+            </tr>
+
+            <tr>
+                <td>8</td>
+                <td>Harry Potter</td>
+                <td>J.K. Rowling</td>
+                <td>Fantasy</td>
+                
+            <tr>
+                <td>9</td>
+                <td>Atomic Habits</td>
+                <td>James Clear</td>
+                <td>Self Help</td>
+               
+            </tr>
+
+            <tr>
+                <td>10</td>
+                <td>Rich Dad Poor Dad</td>
+                <td>Robert Kiyosaki</td>
+                <td>Finance</td>
+               
+            </tr>
+
+            <tr>
+                <td>11</td>
+                <td>Wings of Fire</td>
+                <td>A.P.J. Abdul Kalam</td>
+                <td>Biography</td>
+                
+            </tr>
+
+            <tr>
+                <td>12</td>
+                <td>Ponniyin Selvan</td>
+                <td>Kalki Krishnamurthy</td>
+                <td>History</td>
+              
+            </tr>
+            
+        </table>
+
+    </div>
+     <footer>
+    <p>© 2026 Library Management System | Developed by Monika</p>
+
+</body>
+</html>
